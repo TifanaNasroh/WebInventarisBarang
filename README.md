@@ -1,17 +1,31 @@
-# inventaris_barang_ma
+# Aplikasi Inventaris Barang
 
-A new Flutter project.
+Aplikasi Inventaris Barang merupakan aplikasi mobile berbasis Flutter yang dibuat untuk membantu proses pencatatan dan pengelolaan data inventaris barang.
 
-## Getting Started
+## Fitur Aplikasi
+- Menampilkan data inventaris barang.
+- Menambahkan data barang.
+- Mengelola informasi barang.
+- Mengorganisasi data inventaris melalui aplikasi.
 
-This project is a starting point for a Flutter application.
+## Teknologi yang Digunakan
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
+## Struktur Project
+- `lib/models` – Pengelolaan model data.
+- `lib/screens` – Tampilan halaman aplikasi.
+- `lib/services` – Pengelolaan layanan aplikasi.
+- `lib/widgets` – Komponen antarmuka.
+- `lib/main.dart` – File utama aplikasi.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Cara Menjalankan Project
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone repository ini.
+2. Jalankan perintah `flutter pub get`.
+3. Jalankan aplikasi menggunakan perintah `flutter run`.
+
+## Developer
+Tifana Nasroh
+
+Project ini dibuat sebagai salah satu karya dalam portofolio pengembangan aplikasi mobile.
